@@ -1,16 +1,12 @@
-## Hi there 👋
+Olá! 👋 Sou [João Carlos Rodrigues da Silva].
+Entusiasta de Cibersegurança | Defesa Corporativa | Conscientização
 
-<!--
-**JoaoCarlos12/JoaoCarlos12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou um entusiasta de segurança cibernética bastante motivado e criativo, e busco ativamente soluções para proteger, da melhor maneira possível, as organizações e as pessoas que nelas trabalham. Prezo muito pelo trabalho em equipe e pelo alinhamento de ideias com os meus colegas, para podermos seguir os mesmos padrões de segurança e proteger nossos colaboradores e suas informações. Além disso, busco estar sempre em dia com as políticas impostas pela empresa, para ser o mais ético possível em minhas tomadas de decisão.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Minhas Ferramentas e Tecnologias
+Segurança: [Wireshark]
+Sistemas/Redes: [Linux, Windows Server, TCP/IP]
+Linguagens: [Python, Bash, PowerShell]
+📫 Como me encontrar
+LinkedIn: [www.linkedin.com/in/joaocarlos2007]
+E-mail: [joaocarlosrodrigues0236@gmail.com]
