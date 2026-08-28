@@ -9,7 +9,7 @@ Segurança: [Wireshark]
 
 Sistemas/Redes: [Linux, Windows Server, TCP/IP]
 
-Linguagens: [Python, Bash, PowerShell]
+Linguagens: [Python, Bash, PowerShell, Java]
 
 📫 Como me encontrar
 
